@@ -11,7 +11,7 @@
   "minYoutubeRequestIntervalMs": 1000,
   "candidateBacklogCap": 50,
   "maxCandidatesPerLeaf": 12,
-  "lastCompletedQuotaDate": "2026-12-20",
+  "lastCompletedQuotaDate": "2026-12-21",
   "completedQuotaDays": [
     {
       "quotaDate": "2026-09-25",
@@ -680,6 +680,14 @@
     {
       "quotaDate": "2026-12-20",
       "completedAt": "2026-12-20T15:16:44.863Z",
+      "searchCalls": 0,
+      "candidatePointersAdded": 0,
+      "terminalState": "BARBECUE_SEARCH_PORTFOLIO_EXHAUSTED_REVIEW_PENDING",
+      "providerFailure": null
+    },
+    {
+      "quotaDate": "2026-12-21",
+      "completedAt": "2026-12-21T19:07:32.803Z",
       "searchCalls": 0,
       "candidatePointersAdded": 0,
       "terminalState": "BARBECUE_SEARCH_PORTFOLIO_EXHAUSTED_REVIEW_PENDING",
